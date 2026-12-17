@@ -1,8 +1,6 @@
 # Hi, I'm Jon Luo
 
-I'm a full-stack engineer building open-source tools for teams that run their own infrastructure. I built [BaaS Manager](https://github.com/jonluo94/baasmanager) to help teams deploy and manage Hyperledger Fabric networks on Kubernetes.
-
-These days, I work on [DeepSeek Harness Cloud](https://github.com/GrgChain/deepseek-harness-cloud), a self-hosted workspace for AI agents. I'm especially interested in how people can control what an agent remembers and which tools it can use.
+Exploring what's possible with technology.
 
 <img src="assets/neural-flow.svg" width="100%" alt="Signals flowing through the layers of a neural network" />
 
