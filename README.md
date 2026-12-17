@@ -4,13 +4,17 @@ Exploring what's possible with technology.
 
 <img src="assets/neural-flow.svg" width="100%" alt="Signals flowing through the layers of a neural network" />
 
-## AI and open-source updates
+## AI solutions I'm currently exploring
+
+At [jiuce-ai](https://github.com/jiuce-ai), I explore how AI can help researchers test trading ideas and developers automate routine tasks.
+
+- **Harvis** pairs a local AI research assistant with a backtesting engine for China's A-share market. I test strategy changes on unseen data while keeping risk limits fixed.
+- **Tarvis** uses neural world models to study how risk spreads across crypto assets and how that risk changes over different time horizons.
+- **[Darvis](https://github.com/jiuce-ai/darvis)** is an experimental bot for software development.
+
+I also contribute to [DeepSeek Harness Cloud](https://github.com/GrgChain/deepseek-harness-cloud), where I help users control [what agents remember](https://github.com/GrgChain/deepseek-harness-cloud/pull/4) and [which MCP tools they can use](https://github.com/GrgChain/deepseek-harness-cloud/pull/7) in a [self-hosted workspace](https://github.com/GrgChain/deepseek-harness-cloud/pull/12).
 
 [![Latest commit to DeepSeek Harness Cloud](https://img.shields.io/github/last-commit/GrgChain/deepseek-harness-cloud?label=DeepSeek%20Harness%20Cloud%20%C2%B7%20last%20commit)](https://github.com/GrgChain/deepseek-harness-cloud/commits)
-
-- **Dec 15, 2026** · [Documented how to access a workspace over a local network](https://github.com/GrgChain/deepseek-harness-cloud/pull/12) and what to check when validating a model.
-- **Nov 10, 2026** · [Added automatic tool discovery through MCP](https://github.com/GrgChain/deepseek-harness-cloud/pull/7) and blocked requests with outdated approvals.
-- **Nov 3, 2026** · [Added controls for agent memory](https://github.com/GrgChain/deepseek-harness-cloud/pull/4) so users can search, export, and restore memories across OpenViking, Mem0, and Graphiti.
 
 [All my merged pull requests](https://github.com/search?q=author%3Ajonluo94+is%3Apr+is%3Amerged+sort%3Aupdated-desc&type=pullrequests) · [My repositories](https://github.com/jonluo94?tab=repositories) · [Projects I've starred](https://github.com/jonluo94?tab=stars)
 
