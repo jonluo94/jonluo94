@@ -3,18 +3,12 @@
 ## 🚀 About Me
 **Full-Stack Engineer, Open-Source, Cloud, Blockchain, AI, Code-Enthusiast.**
 
-**全栈工程师，开源，云计算，区块链，AI，代码爱好者。**
-
 ## 🛠 Skills
 - **Language:** `Go`, `Python`, `Java` and `JavaScript`.
 - **Databases：** `Mysql`、`Mongo` and `Redis`.
 - **Cloud:** `K8s`, `K3s` and `DevOps`.
 - **Blockchain:** `Hyperledger Fabric`, `Ethereum`, `Cosmos` and `Sui`.
 - **AI：** `NLP`, `Pytorch`, `Transformer` and `GPT`.
-
-## 💡 My Products
-
-## 🧑‍💻 Open Source and Tutorials
 
 ## 📫 Contact Me
 
