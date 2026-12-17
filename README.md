@@ -4,22 +4,25 @@ Exploring what's possible with technology.
 
 <img src="assets/neural-flow.svg" width="100%" alt="Signals flowing through the layers of a neural network" />
 
-## AI solutions I'm currently exploring
+## Building AI agents and world models for specific use cases
 
-At [jiuce-ai](https://github.com/jiuce-ai), I explore how AI can help researchers test trading ideas and developers automate routine tasks.
+My projects at [jiuce-ai](https://github.com/jiuce-ai)
 
-- **Harvis** pairs a local AI research assistant with a backtesting engine for China's A-share market. I test strategy changes on unseen data while keeping risk limits fixed.
-- **Tarvis** uses neural world models to study how risk spreads across crypto assets and how that risk changes over different time horizons.
-- **[Darvis](https://github.com/jiuce-ai/darvis)** is an experimental bot for software development.
+- **Harvis** is an AI agent for A-share research and strategy backtesting.
+- **Tarvis** uses world models to study how risk spreads across crypto assets.
+- **[Darvis](https://github.com/jiuce-ai/darvis)** is an experimental coding assistant.
 
 ## Tech stack
 
-| Area | Technologies |
+| Area | Tools and techniques |
 | --- | --- |
-| AI and agents | NLP, PyTorch, Transformers, GPT, MCP |
-| Languages | Go, Python, Java, JavaScript |
-| Cloud and DevOps | Kubernetes, K3s |
-| Databases | MySQL, MongoDB, Redis |
+| AI agents | DeepSeek Harness, MCP, tool calling, agent memory |
+| Machine learning | PyTorch, Transformers, world models, reinforcement learning |
+| Languages | Python, Go, TypeScript, JavaScript, Java |
+| Web development | FastAPI, WebSockets, React, Vite, Tailwind CSS |
+| Data analysis | NumPy, pandas, PyArrow, strategy backtesting |
+| Databases | SQLite, MySQL, MongoDB, Redis |
+| Infrastructure | Docker, Kubernetes, K3s |
 | Blockchain | Hyperledger Fabric, Ethereum, Cosmos, Sui |
 
 ## GitHub stats
