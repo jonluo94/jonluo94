@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="196" viewBox="0 0 1000 196" role="img" aria-labelledby="title">
+  <title id="title">Signals passing through seven layers of a neural network</title>
+  <style>
+    /* One repeat of the gradient per cycle keeps the loop seamless. */
+    @keyframes flow { to { transform: translateX(420px); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wave { animation: flow 2.8s linear infinite; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x2="1000">
+      <stop stop-color="#42f5cc"/>
+      <stop offset=".27" stop-color="#4dceff"/>
+      <stop offset=".5" stop-color="#9a92ff"/>
+      <stop offset=".73" stop-color="#e78bff"/>
+      <stop offset="1" stop-color="#ff557f"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r=".9" fill="#b9cdff" opacity=".14"/>
+    </pattern>
+    <rect id="panel" width="1000" height="196" rx="12"/>
+    <linearGradient id="pulse" gradientUnits="userSpaceOnUse" x2="420" spreadMethod="repeat">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".18" stop-color="white" stop-opacity=".45"/>
+      <stop offset=".24" stop-color="white"/>
+      <stop offset=".255" stop-color="white"/>
+      <stop offset=".265" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse2" xlink:href="#pulse" x1="105" x2="525"/>
+    <linearGradient id="pulse3" xlink:href="#pulse" x1="210" x2="630"/>
+    <linearGradient id="pulse4" xlink:href="#pulse" x1="315" x2="735"/>
+    <mask id="a"><rect class="wave" x="-420" width="1420" height="196" fill="url(#pulse)"/></mask>
+    <mask id="b"><rect class="wave" x="-420" width="1420" height="196" fill="url(#pulse2)"/></mask>
+    <mask id="c"><rect class="wave" x="-420" width="1420" height="196" fill="url(#pulse3)"/></mask>
+    <mask id="d"><rect class="wave" x="-420" width="1420" height="196" fill="url(#pulse4)"/></mask>
+
+    <!-- The same curves carry the resting connections and the moving signals. -->
+    <path id="upper" d="M0 55 H80 C140 55 160 30 220 30 S300 80 360 80
+      S440 146 500 146 S580 116 640 116 S720 30 780 30 S860 55 920 55 H1000"/>
+    <path id="lower" d="M0 141 H80 C140 141 160 166 220 166 S300 116 360 116
+      S440 50 500 50 S580 80 640 80 S720 166 780 166 S860 141 920 141 H1000"/>
+    <path id="inward" d="M0 98 H80 C140 98 160 64 220 64 S300 44 360 44
+      S440 98 500 98 S580 152 640 152 S720 132 780 132 S860 98 920 98 H1000"/>
+    <path id="outward" d="M0 98 H80 C140 98 160 132 220 132 S300 152 360 152
+      S440 98 500 98 S580 44 640 44 S720 64 780 64 S860 98 920 98 H1000"/>
+    <path id="branches" d="M80 55 C140 55 160 98 220 98 S300 116 360 116 S440 146 500 146
+      S580 152 640 152 S720 98 780 98 S860 55 920 55
+      M80 141 C140 141 160 98 220 98 S300 80 360 80 S440 50 500 50
+      S580 44 640 44 S720 98 780 98 S860 141 920 141
+      M80 98 H220 M780 98 H920
+      M220 30 C280 30 300 44 360 44 S440 50 500 50 S580 116 640 116 S720 132 780 132
+      M220 166 C280 166 300 152 360 152 S440 146 500 146 S580 80 640 80 S720 64 780 64
+      M80 55 C140 55 160 64 220 64 S300 116 360 116 S440 98 500 98
+      S580 80 640 80 S720 30 780 30
+      M80 141 C140 141 160 132 220 132 S300 80 360 80 S440 98 500 98
+      S580 116 640 116 S720 166 780 166"/>
+    <g id="neuron">
+      <circle r="11" fill="currentColor" opacity=".1"/>
+      <circle r="6" stroke="currentColor" stroke-width="1.5" fill="#111126"/>
+      <circle r="3" fill="currentColor"/>
+    </g>
+    <g id="three">
+      <use xlink:href="#neuron" y="55"/>
+      <use xlink:href="#neuron" y="98"/>
+      <use xlink:href="#neuron" y="141"/>
+    </g>
+    <g id="five">
+      <use xlink:href="#neuron" y="30"/>
+      <use xlink:href="#neuron" y="64"/>
+      <use xlink:href="#neuron" y="98"/>
+      <use xlink:href="#neuron" y="132"/>
+      <use xlink:href="#neuron" y="166"/>
+    </g>
+    <g id="four">
+      <use xlink:href="#neuron" y="44"/>
+      <use xlink:href="#neuron" y="80"/>
+      <use xlink:href="#neuron" y="116"/>
+      <use xlink:href="#neuron" y="152"/>
+    </g>
+    <marker id="spark" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="13" refY="13">
+      <circle cx="13" cy="13" r="12" fill="white" opacity=".2"/>
+      <circle cx="13" cy="13" r="5" fill="white"/>
+    </marker>
+  </defs>
+
+  <use xlink:href="#panel" fill="#0d1021"/>
+  <use xlink:href="#panel" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="1.5">
+    <use xlink:href="#branches" opacity=".34"/>
+    <g opacity=".55">
+      <use xlink:href="#upper"/>
+      <use xlink:href="#lower"/>
+      <use xlink:href="#inward"/>
+      <use xlink:href="#outward"/>
+    </g>
+  </g>
+  <use xlink:href="#three" x="80" color="#48efdd"/>
+  <use xlink:href="#five" x="220" color="#55dcff"/>
+  <use xlink:href="#four" x="360" color="#77baff"/>
+  <g color="#b0a0ff">
+    <use xlink:href="#neuron" x="500" y="50"/>
+    <use xlink:href="#neuron" x="500" y="98"/>
+    <use xlink:href="#neuron" x="500" y="146"/>
+  </g>
+  <use xlink:href="#four" x="640" color="#d797ff"/>
+  <use xlink:href="#five" x="780" color="#fa82d9"/>
+  <use xlink:href="#three" x="920" color="#ff699c"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="3.5" marker-mid="url(#spark)">
+    <use xlink:href="#upper" mask="url(#a)"/>
+    <use xlink:href="#inward" mask="url(#b)"/>
+    <use xlink:href="#lower" mask="url(#c)"/>
+    <use xlink:href="#outward" mask="url(#d)"/>
+  </g>
+</svg>
